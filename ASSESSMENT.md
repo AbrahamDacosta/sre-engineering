@@ -297,6 +297,6 @@ votre-repo/
 
 **Envoyez :**
 - Lien GitHub/GitLab public
-- À : [recrutement-tech@company.com]
+- À : [recrutement@box.africa] avec pour objet [HR][DEVOPS] Test - Nom Prénom
 
 ---

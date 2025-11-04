@@ -110,7 +110,7 @@ Consultez le fichier `ASSESSMENT.md` pour les instructions complètes de l'éval
 
 ## 📞 Support
 
-Pour toute question durant l'évaluation : [recrutement-tech@company.com]
+Pour toute question durant l'évaluation : [recrutement@box.africa]
 
 ---
 
