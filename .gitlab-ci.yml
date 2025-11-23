@@ -1,0 +1,33 @@
+stages:
+  - test
+  - build
+  - security
+  - deploy-staging
+  - deploy-production
+
+test:
+  stage: test
+  script:
+    - npm install
+    - npm test
+
+build:
+  stage: build
+  script:
+    - docker build -t $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA .
+
+security:
+  stage: security
+  script:
+    - trivy image $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA || exit 1
+
+deploy-staging:
+  stage: deploy-staging
+  script:
+    - echo "Deploying to staging (simulation)"
+
+deploy-production:
+  stage: deploy-production
+  when: manual
+  script:
+    - echo "Deploying to production"
